@@ -1,0 +1,71 @@
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">◧</span>
+    <div>
+      <h1>LedgerLens</h1>
+      <p>Turn invoices and receipts into checked spreadsheet rows.</p>
+    </div>
+  </div>
+  @if (status(); as s) {
+    @if (s.mode === 'demo') {
+      <span class="pill demo" title="Runs without an AI key">Demo mode</span>
+    } @else {
+      <span class="pill live"
+        >{{ s.remainingToday }} of {{ s.dailyLimitPerVisitor }} free reads left today</span
+      >
+    }
+  }
+</header>
+
+<main>
+  <ol class="steps" aria-label="How it works">
+    <li [class.active]="!session()">1. Upload</li>
+    <li [class.active]="!!session()">2. Check</li>
+    <li>3. Export</li>
+  </ol>
+
+  @if (error()) {
+    <p class="alert error" role="alert">
+      {{ error() }} <button type="button" class="link" (click)="error.set(null)">Dismiss</button>
+    </p>
+  }
+  @if (notice()) {
+    <p class="alert ok" role="status">{{ notice() }}</p>
+  }
+  @if (busy()) {
+    <p class="alert info" role="status">
+      <span class="spinner" aria-hidden="true"></span> Reading the document…
+    </p>
+  }
+
+  @if (session(); as s) {
+    <app-review-panel
+      [session]="s"
+      [findDuplicate]="duplicateLabel"
+      (approved)="approve($event)"
+      (cancelled)="close()"
+    />
+  } @else {
+    <app-upload-panel
+      [samples]="samples()"
+      [status]="status()"
+      [busy]="busy()"
+      (fileChosen)="readFile($event)"
+      (sampleChosen)="readSample($event)"
+    />
+  }
+
+  <app-batch-table
+    [documents]="batch.documents()"
+    [totals]="batch.totals()"
+    [exporting]="exporting()"
+    (exportAs)="exportBatch($event)"
+    (removed)="batch.remove($event)"
+    (cleared)="clearBatch()"
+  />
+</main>
+
+<footer class="footer muted small">
+  A portfolio project. The AI can make mistakes, so every document is checked by a person before
+  export.
+</footer>
