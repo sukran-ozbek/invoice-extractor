@@ -1,0 +1,61 @@
+{
+  "documentType": "receipt",
+  "vendorName": "Northgate Hardware Depot",
+  "vendorTaxId": null,
+  "vendorAddress": "1200 Example Road, Lakeside",
+  "customerName": null,
+  "documentNumber": "T-58213",
+  "issueDate": "2026-12-21",
+  "dueDate": null,
+  "currency": "USD",
+  "lineItems": [
+    {
+      "description": "Wood screws 4x40 (100)",
+      "quantity": 1.0,
+      "unitPrice": 6.9,
+      "amount": 6.9
+    },
+    {
+      "description": "Wall plugs 8mm (50)",
+      "quantity": 2.0,
+      "unitPrice": 3.45,
+      "amount": 6.9
+    },
+    {
+      "description": "Paint roller 25cm",
+      "quantity": 1.0,
+      "unitPrice": 8.99,
+      "amount": 8.99
+    },
+    {
+      "description": "Masking tape 38mm",
+      "quantity": 3.0,
+      "unitPrice": 2.79,
+      "amount": 8.37
+    },
+    {
+      "description": "Sandpaper assorted",
+      "quantity": 1.0,
+      "unitPrice": 4.5,
+      "amount": 4.5
+    }
+  ],
+  "subtotal": 35.66,
+  "taxRate": 7.0,
+  "taxAmount": 2.5,
+  "total": 40.16,
+  "paymentMethod": "Cash",
+  "confidence": {
+    "vendorName": 0.97,
+    "documentNumber": 0.97,
+    "issueDate": 0.97,
+    "dueDate": 0.9,
+    "currency": 0.97,
+    "subtotal": 0.97,
+    "taxAmount": 0.97,
+    "total": 0.62
+  },
+  "notes": [
+    "The printed total is 2.00 higher than subtotal plus tax."
+  ]
+}

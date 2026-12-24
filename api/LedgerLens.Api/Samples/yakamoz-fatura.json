@@ -1,0 +1,47 @@
+{
+  "documentType": "invoice",
+  "vendorName": "Yakamoz Yazılım Danışmanlık Ltd. Şti.",
+  "vendorTaxId": "VKN 0000000000",
+  "vendorAddress": "Örnek Mah. Deneme Sok. No: 5, Konak / İzmir",
+  "customerName": "Lavanta Kafe",
+  "documentNumber": "YKM2026000000318",
+  "issueDate": "2026-12-15",
+  "dueDate": "2026-12-30",
+  "currency": "TRY",
+  "lineItems": [
+    {
+      "description": "Web sitesi bakım hizmeti (Aralık 2026)",
+      "quantity": 1.0,
+      "unitPrice": 7500.0,
+      "amount": 7500.0
+    },
+    {
+      "description": "Ek geliştirme saati",
+      "quantity": 6.0,
+      "unitPrice": 950.0,
+      "amount": 5700.0
+    },
+    {
+      "description": "Alan adı yenileme (1 yıl)",
+      "quantity": 1.0,
+      "unitPrice": 420.0,
+      "amount": 420.0
+    }
+  ],
+  "subtotal": 13620.0,
+  "taxRate": 20.0,
+  "taxAmount": 2724.0,
+  "total": 16344.0,
+  "paymentMethod": "Havale/EFT",
+  "confidence": {
+    "vendorName": 0.97,
+    "documentNumber": 0.97,
+    "issueDate": 0.97,
+    "dueDate": 0.97,
+    "currency": 0.97,
+    "subtotal": 0.97,
+    "taxAmount": 0.97,
+    "total": 0.97
+  },
+  "notes": []
+}

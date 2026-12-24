@@ -1,0 +1,30 @@
+[
+  {
+    "id": "studio-invoice",
+    "fileName": "studio-invoice.pdf",
+    "mediaType": "application/pdf",
+    "title": "Design studio invoice",
+    "description": "English PDF invoice in USD with sales tax."
+  },
+  {
+    "id": "yakamoz-fatura",
+    "fileName": "yakamoz-fatura.pdf",
+    "mediaType": "application/pdf",
+    "title": "Turkish software invoice",
+    "description": "Turkish PDF invoice in TRY with 20% VAT (KDV)."
+  },
+  {
+    "id": "cafe-receipt",
+    "fileName": "cafe-receipt.png",
+    "mediaType": "image/png",
+    "title": "Café receipt",
+    "description": "Photo of a short receipt in EUR, prices include VAT."
+  },
+  {
+    "id": "hardware-receipt",
+    "fileName": "hardware-receipt.png",
+    "mediaType": "image/png",
+    "title": "Hardware store receipt",
+    "description": "Slightly tilted, blurry photo whose printed total doesn't add up."
+  }
+]

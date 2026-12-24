@@ -1,0 +1,53 @@
+{
+  "documentType": "invoice",
+  "vendorName": "Bluefjord Design Studio",
+  "vendorTaxId": "EIN 00-0000000",
+  "vendorAddress": "418 Example Avenue, Suite 2, Springfield, ST 00001",
+  "customerName": "Harbor & Pine Bakery",
+  "documentNumber": "BDS-2026-0147",
+  "issueDate": "2026-12-02",
+  "dueDate": "2027-01-01",
+  "currency": "USD",
+  "lineItems": [
+    {
+      "description": "Brand identity workshop (half day)",
+      "quantity": 1.0,
+      "unitPrice": 650.0,
+      "amount": 650.0
+    },
+    {
+      "description": "Logo design, 3 concepts and 2 revision rounds",
+      "quantity": 1.0,
+      "unitPrice": 1200.0,
+      "amount": 1200.0
+    },
+    {
+      "description": "Business card layout",
+      "quantity": 2.0,
+      "unitPrice": 85.0,
+      "amount": 170.0
+    },
+    {
+      "description": "Social media templates (set of 10)",
+      "quantity": 1.0,
+      "unitPrice": 340.0,
+      "amount": 340.0
+    }
+  ],
+  "subtotal": 2360.0,
+  "taxRate": 8.25,
+  "taxAmount": 194.7,
+  "total": 2554.7,
+  "paymentMethod": "Bank transfer",
+  "confidence": {
+    "vendorName": 0.97,
+    "documentNumber": 0.97,
+    "issueDate": 0.97,
+    "dueDate": 0.97,
+    "currency": 0.97,
+    "subtotal": 0.97,
+    "taxAmount": 0.97,
+    "total": 0.97
+  },
+  "notes": []
+}
