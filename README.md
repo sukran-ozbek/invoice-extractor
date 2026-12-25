@@ -4,7 +4,7 @@ LedgerLens reads invoices and receipts (PDF or photo) with Claude, shows what it
 
 It is built for the boring part of bookkeeping: a small business or an accounting office gets a pile of bills every month, and someone types vendor, date and totals into a spreadsheet. LedgerLens does the typing; a person still makes every decision.
 
-> **Live demo:** _add your link here_
+> **Live demo:** https://invoice-extractor-black.vercel.app (demo mode: the four sample documents work without an API key)
 >
 > ![LedgerLens review screen](docs/screenshot.png)
 > _Add a screenshot to `docs/screenshot.png` after your first run._
